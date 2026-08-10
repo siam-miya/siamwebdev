@@ -40,7 +40,7 @@ export default function Navbar() {
   return (
     <>
       <nav
-        className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
+        className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b border-b-[rgba(0,0,0,0.24)] ${
           scrolled
             ? 'bg-[#FDF4EA]/90 backdrop-blur-md shadow-sm border-b border-zinc-200/80 py-3'
             : isHomePage
