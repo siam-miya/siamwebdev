@@ -3,7 +3,7 @@ import Footer from '@/components/Footer';
 
 
 export const metadata = {
-  title: "Siam Web Dev",
+  title: "Siamwebdev portfolio",
   icons: {
     icon: "/favicon.png",
   },

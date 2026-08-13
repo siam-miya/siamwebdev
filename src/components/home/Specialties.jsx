@@ -99,43 +99,44 @@ export default function Specialties() {
             ))}
           </div>
 
-          {/* Right Dark Call to Action Card with Visible Gmail Image */}
-          <motion.div 
-            className="lg:col-span-4 bg-zinc-950 rounded-2xl p-8 text-white flex flex-col justify-between relative overflow-hidden min-h-[320px] group"
-            initial={{ opacity: 0, scale: 0.95 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-          >
-            {/* Top Right Arrow */}
-            <div className="flex justify-end relative z-10">
-              <Link href="/contact" className="hover:opacity-80 transition">
-                <FiArrowUpRight className="text-amber-500 text-4xl" />
-              </Link>
-            </div>
+<motion.div 
+  className="lg:col-span-4 bg-zinc-950 rounded-2xl p-8 text-white flex flex-col justify-between relative overflow-hidden min-h-[320px] group"
+  initial={{ opacity: 0, scale: 0.95 }}
+  whileInView={{ opacity: 1, scale: 1 }}
+  viewport={{ once: true }}
+  transition={{ duration: 0.5 }}
+>
+  {/* Top Right Arrow */}
+  <div className="flex justify-end relative z-10">
+    <Link href="/contact" className="hover:opacity-80 transition">
+      <FiArrowUpRight className="text-amber-500 text-4xl" />
+    </Link>
+  </div>
 
-            {/* Middle Gmail Image (Clearly Visible) */}
-            <div className="my-auto py-4 flex items-center justify-center relative z-10">
-              <Image 
-                src={gmaiphoto} 
-                alt="Gmail Icon" 
-                className="w-24 h-24 sm:w-28 sm:h-28 object-contain group-hover:scale-110 transition-transform duration-300" 
-              />
-            </div>
+  {/* Middle Gmail Image (Clearly Visible) */}
+  <div className="my-auto py-4 flex items-center justify-center relative z-10">
+    <Image 
+      src={gmaiphoto} 
+      alt="Gmail Icon" 
+      className="w-24 h-24 sm:w-28 sm:h-28 object-contain group-hover:scale-110 transition-transform duration-300" 
+    />
+  </div>
 
-            {/* Bottom Content */}
-            <div className="space-y-2 relative z-10">
-              <span className="text-amber-500 text-xs font-bold uppercase tracking-widest">
-                SAY HELLO!
-              </span>
-              <a 
-                href="mailto:siammiya@gmail.com" 
-                className="block text-2xl md:text-3xl font-black text-white hover:text-amber-500 transition break-all"
-              >
-                siammiya@gmail.com
-              </a>
-            </div>
-          </motion.div>
+  {/* Bottom Content */}
+  <div className="space-y-2 relative z-10">
+    <span className="text-amber-500 text-xs font-bold uppercase tracking-widest">
+      SAY HELLO!
+    </span>
+    <a 
+      href="https://mail.google.com/mail/?view=cm&fs=1&to=siammiya2024@gmail.com&su=Service%20Inquiry" 
+      target="_blank"
+      rel="noopener noreferrer"
+      className="block text-2xl md:text-3xl font-black text-white hover:text-amber-500 transition break-all"
+    >
+      siammiya2024@gmail.com
+    </a>
+  </div>
+</motion.div>
 
         </div>
 

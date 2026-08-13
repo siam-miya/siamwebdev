@@ -33,34 +33,36 @@ export default function Footer() {
               <span>Based in Bangladesh</span>
               <span className="text-zinc-600">|</span>
               <div className="flex items-center gap-3 text-lg text-zinc-300">
-                <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="hover:text-amber-500 transition-colors">
+                <Link href="https://github.com/siam-miya" target="_blank" rel="noopener noreferrer" className="hover:text-amber-500 transition-colors">
                   <FiGithub />
-                </a>
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hover:text-amber-500 transition-colors">
+                </Link>
+                <Link href="https://www.linkedin.com/in/siammiyawebdev/" target="_blank" rel="noopener noreferrer" className="hover:text-amber-500 transition-colors">
                   <FiLinkedin />
-                </a>
-                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="hover:text-amber-500 transition-colors">
+                </Link>
+                <Link href="https://www.facebook.com/websitebuildstudio" target="_blank" rel="noopener noreferrer" className="hover:text-amber-500 transition-colors">
                   <FiFacebook />
-                </a>
+                </Link>
               </div>
             </div>
           </div>
 
           {/* Middle Card: Email CTA */}
-          <div className="lg:col-span-3 bg-[#171717] rounded-2xl p-6 border border-zinc-800/80 flex flex-col justify-between group hover:border-zinc-700 transition-all min-h-[180px]">
-            <p className="text-zinc-400 text-sm font-medium leading-snug">
-              Looking for a dedicated MERN & Next.js Developer?
-            </p>
-            <div className="flex items-center justify-between gap-2 mt-6">
-              <a 
-                href="mailto:siammiya@gmail.com" 
-                className="text-amber-500 font-bold text-base sm:text-lg hover:underline truncate"
-              >
-                siammiya@gmail.com
-              </a>
-              <FiArrowUpRight className="text-amber-500 text-xl flex-shrink-0 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-            </div>
-          </div>
+<div className="lg:col-span-3 bg-[#171717] rounded-2xl p-6 border border-zinc-800/80 flex flex-col justify-between group hover:border-zinc-700 transition-all min-h-[180px]">
+  <p className="text-zinc-400 text-sm font-medium leading-snug">
+    Looking for a dedicated MERN & Next.js Developer?
+  </p>
+  <div className="flex items-center justify-between gap-2 mt-6">
+    <a 
+      href="https://mail.google.com/mail/?view=cm&fs=1&to=siammiya2024@gmail.com&su=Project%20Inquiry" 
+      target="_blank" 
+      rel="noopener noreferrer"
+      className="text-amber-500 font-bold text-base sm:text-lg hover:underline truncate"
+    >
+      siammiya2024@gmail.com
+    </a>
+    <FiArrowUpRight className="text-amber-500 text-xl flex-shrink-0 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+  </div>
+</div>
 
           {/* Right Card: Secondary CTA / Contact */}
           <div className="lg:col-span-4 bg-[#171717] rounded-2xl p-6 border border-zinc-800/80 flex flex-col justify-between group hover:border-zinc-700 transition-all min-h-[180px]">

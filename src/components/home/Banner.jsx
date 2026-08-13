@@ -5,9 +5,9 @@ import Image from 'next/image';
 import { motion, useInView, useMotionValue, useSpring } from 'framer-motion';
 import { useEffect, useRef } from 'react';
 import { FiArrowUpRight, FiArrowDown } from 'react-icons/fi';
-import { FaGithub, FaLinkedin } from 'react-icons/fa6';
+import { FaFacebookF, FaGithub, FaLinkedin } from 'react-icons/fa6';
 import { BsDribbble } from 'react-icons/bs';
-import banner_image from "../../../public/webdev.jpg";
+import banner_image from "../../../public/about me p.png";
 
 // ১. সংকলিত প্রজেক্ট কাউন্টারের জন্য সাব-কম্পোনেন্ট
 function AnimatedCounter({ value = 15 }) {
@@ -164,15 +164,16 @@ export default function Banner() {
               
               {/* Social Icons */}
               <div className="flex items-center gap-4 text-zinc-800">
-                <a href="https://github.com" target="_blank" rel="noreferrer" className="hover:text-amber-600 transition">
+                  <Link href="https://www.facebook.com/websitebuildstudio" target="_blank" className="hover:text-amber-600 transition">
+                  <FaFacebookF size={20} />
+                </Link>
+                <Link href="https://github.com/siam-miya" target="_blank" rel="noreferrer" className="hover:text-amber-600 transition">
                   <FaGithub size={20} />
-                </a>
-                <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="hover:text-amber-600 transition">
+                </Link>
+                <Link href="https://www.linkedin.com/in/siammiyawebdev/" target="_blank" rel="noreferrer" className="hover:text-amber-600 transition">
                   <FaLinkedin size={20} />
-                </a>
-                <a href="#" className="hover:text-amber-600 transition">
-                  <BsDribbble size={20} />
-                </a>
+                </Link>
+              
               </div>
             </div>
           </motion.div>
@@ -190,7 +191,7 @@ export default function Banner() {
                 src={banner_image}
                 alt="Siam Web Dev"
                 fill
-                className="object-cover grayscale hover:grayscale-0 transition duration-500"
+                className="object-cover  transition duration-500"
                 priority
               />
             </div>

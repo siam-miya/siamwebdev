@@ -69,7 +69,7 @@ export default function SimpleAbout() {
                 <p className="text-xs text-zinc-500 font-medium mt-1">Projects Completed</p>
               </div>
               <div>
-                <h3 className="text-3xl sm:text-4xl font-black text-zinc-950">10+</h3>
+                <h3 className="text-3xl sm:text-4xl font-black text-zinc-950">13+</h3>
                 <p className="text-xs text-zinc-500 font-medium mt-1">Happy Clients</p>
               </div>
               <div>
@@ -78,11 +78,13 @@ export default function SimpleAbout() {
               </div>
             </div>
 
-            {/* Resume Action Button */}
+            {/* Resume Action Button (Fixed standard <a> tag with public relative path) */}
             <div className="pt-4">
               <a
-                href="/resume.pdf"
-                download
+                href="/MD_Siam_Miya_Resume.pdf"
+                download="MD_Siam_Miya_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-zinc-950 text-white font-bold text-sm px-7 py-4 rounded-xl hover:bg-amber-600 transition-all duration-300 shadow-md group"
               >
                 Download my resume
